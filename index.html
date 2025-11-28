@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alerta de Fake News</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="cabecalho-com-imagem">
+  <div class="conteudo-cabecalho">
+    <h1> Blog - Alerta de Fake News</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+      </ul>
+      
+    </nav>
+  </div>
+</header>
+
+  <!-- Tradução -->
+  <div id="google_translate_element"></div>
+
+
+  <!-- Artigos -->
+  <section id="artigos" class="artigos container">
+    <div class="card">
+      <img src="C:\Users\vaine\OneDrive\Imagens\Capturas de tela\Captura de tela 2025-11-28 112753.png" alt="lupa">
+      <div class="info">
+        <span class="categoria">Guias</span>
+        <span class="data">15 Nov 2024 • 8 min</span>
+        <h2>Como Identificar Fake News: Guia Completo</h2>
+        <p>Aprenda as principais técnicas para reconhecer notícias falsas e proteger-se da desinformação online.</p>
+        <a href="guia.html">Ler mais →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\vaine\OneDrive\Imagens\Capturas de tela\Captura de tela 2025-11-28 113008.png" alt="Logo social">
+      <div class="info">
+        <span class="categoria">Análise</span>
+        <span class="data">12 Nov 2024 • 6 min</span>
+        <h2>O Papel das Redes Sociais na Disseminação de Fake News</h2>
+        <p>Entenda como as plataformas digitais amplificam a desinformação e o que fazer a respeito.</p>
+        <a href="analise.html">Ler mais →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\vaine\OneDrive\Imagens\Capturas de tela\Captura de tela 2025-11-28 113135.png" alt="Notebook com gráficos">
+      <div class="info">
+        <span class="categoria">Ferramentas</span>
+        <span class="data">10 Nov 2024 • 10 min</span>
+        <h2>Ferramentas de Fact-Checking: Top 10</h2>
+        <p>Conheça as melhores ferramentas gratuitas para verificar a veracidade de informações online.</p>
+        <a href="ferramentas.html">Ler mais →</a>
+      </div>
+    </div>
+  </section>
+
+  
+    <!-- Seção de verificação destacada -->
+
+<section class="secao-verificacao">
+  <a href="https://g1.globo.com/fato-ou-fake/" target="_blank" class="botao-verificar-destaque">
+    🔍 Verificar Notícia
+  </a>
+</section>
+
+  <!-- Matérias confiáveis -->
+  <section id="materias" class="container">
+    <h2>Matérias Confiáveis sobre Fake News</h2>
+    <ul class="materias-lista">
+      <li>
+        <a href="https://g1.globo.com/fato-ou-fake/" target="_blank">
+          📰 G1 Fato ou Fake – Checagem de fatos do Grupo Globo
+        </a>
+        <p>Serviço que desmente boatos virais com uso de ferramentas de verificação e inteligência artificial.</p>
+      </li>
+      <li>
+        <a href="https://www12.senado.leg.br/verifica/materias-especiais/2025/fake-news-e-boatos-veja-como-funciona-o-senado-verifica" target="_blank">
+          🏛️ Senado Verifica – Checagem institucional do Senado Federal
+        </a>
+        <p>Explica como funciona o serviço oficial de verificação de informações falsas sobre o Parlamento.</p>
+      </li>
+      <li>
+        <a href="https://www.todamateria.com.br/fake-news/" target="_blank">
+          📚 Toda Matéria – Explicação sociológica sobre fake news
+        </a>
+        <p>Artigo educativo sobre o surgimento, impacto e disseminação das fake news nas redes sociais.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Quiz -->
+  <section id="quiz" class="container">
+  <h2>🧠 Teste seus conhecimentos sobre Fake News</h2>
+  <div id="quiz-container">
+    <h3>Qual dessas é uma característica comum de fake news?</h3>
+    <button onclick="checkAnswer(this)">Sensacionalismo exagerado</button>
+    <button onclick="checkAnswer(this)">Fonte confiável e verificada</button>
+    <button onclick="checkAnswer(this)">Dados oficiais do governo</button>
+  </div>
+  <p id="feedback"></p>
+</section>
+
+  <section id="verificar" class="container">
+  <h2>Verifique uma notícia com fontes confiáveis</h2>
+  <div class="botoes-verificacao">
+    <a href="https://lupa.news" target="_blank">🔍 Agência Lupa</a>
+    <a href="https://www.boatos.org" target="_blank">⚠️ Boatos.org</a>
+  </div>
+</section>
+
+  <!-- Gráfico -->
+  <section class="container">
+    <h2>Estatísticas de Fake News</h2>
+    <canvas id="graficoFakeNews" width="400" height="200"></canvas>
+  </section>
+
+  <section id="sobre" class="container">
+  <h2>Sobre o Projeto de Extensão</h2>
+  <p>
+    O <strong>Alerta de FakeNews </strong> é um projeto de extensão universitária com o objetivo de promover a educação midiática e combater a desinformação em ambientes digitais.
+    Desenvolvido por estudantes e educadores, o projeto oferece conteúdos acessíveis para todas as idades, incluindo guias, análises, ferramentas de verificação e atividades interativas.
+  </p>
+  <p>
+    A iniciativa surgiu da necessidade de preparar a população para lidar com o excesso de informações nas redes sociais, especialmente em períodos eleitorais e de crise sanitária.
+    O site funciona como uma plataforma educativa, com foco em inclusão digital, pensamento crítico e cidadania informada.
+  </p>
+</section>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Alerta de FakeNews • Criado por: Vanessa Silva França - Curso de Análise e Desenvolvimento de Sistemas pela UnigranRio Afya.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Quiz
+    function checkAnswer(button) {
+      const feedback = document.getElementById("feedback");
+      if (button.textContent === "Sensacionalismo exagerado") {
+        feedback.textContent = "✅ Correto! Fake news costumam usar exageros.";
+        feedback.style.color = "green";
+      } else {
+        feedback.textContent = "❌ Ops! Essa é uma característica de notícias verdadeiras.";
+        feedback.style.color = "red";
+      }
+    }
+
+    // Gráfico
+    const ctx = document.getElementById('graficoFakeNews').getContext('2d');
+    const grafico = new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: ['Política', 'Saúde', 'Tecnologia', 'Educação'],
+        datasets: [{
+          label: 'Casos de Fake News em 2025',
+          data: [120, 95, 60, 40],
+          backgroundColor: '#1e88e5'
+        }]
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y: { beginAtZero: true }
+        }
+      }
+    });
+
+    // Tradução
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'en,es,fr,de',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      }, 'google_translate_element');
+    }
+  </script>
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

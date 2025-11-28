@@ -1,0 +1,391 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+header {
+  background-color: #052744;
+  color: white;
+  padding: 2em 0;
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 1em;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1em;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-verificar {
+  background-color: #ffffff;
+  color: #1e88e5;
+  padding: 0.5em 1em;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin: 2em 0;
+  justify-content: center;
+}
+
+.categorias button {
+  background-color: #e3f2fd;
+  border: none;
+  padding: 0.5em 1em;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.categorias .ativo {
+  background-color: #1e88e5;
+  color: white;
+}
+
+.artigos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2em;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card .info {
+  padding: 1em;
+}
+
+.card .categoria {
+  font-size: 0.9em;
+  color: #1e88e5;
+  font-weight: bold;
+}
+
+.card .data {
+  font-size: 0.8em;
+  color: #777;
+  display: block;
+  margin-bottom: 0.5em;
+}
+
+.card h2 {
+  margin: 0.5em 0;
+}
+
+.card p {
+  font-size: 0.95em;
+  margin-bottom: 1em;
+}
+
+.card a {
+  color: #1e88e5;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  background-color: #e3f2fd;
+  text-align: center;
+  padding: 1em;
+  font-size: 0.9em;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .artigos {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-verificar {
+    margin-top: 1em;
+  }
+}
+.materias-lista {
+  list-style: none;
+  padding: 0;
+}
+
+.materias-lista li {
+  background-color: #ffffff;
+  border-left: 5px solid #1e88e5;
+  margin-bottom: 1em;
+  padding: 1em;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.materias-lista a {
+  font-weight: bold;
+  color: #1e88e5;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 0.5em;
+}
+
+.materias-lista p {
+  margin: 0;
+  font-size: 0.95em;
+  color: #555;
+}
+
+#sobre {
+  background-color: #e3f2fd;
+  padding: 2em;
+  border-radius: 10px;
+  margin-top: 2em;
+}
+
+#sobre h2 {
+  color: #1e88e5;
+  margin-bottom: 1em;
+}
+
+#sobre p {
+  font-size: 1em;
+  line-height: 1.6;
+  margin-bottom: 1em;
+}
+
+.botoes-verificacao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  margin-top: 1em;
+}
+
+.botoes-verificacao a {
+  background-color: #1e88e5;
+  color: white;
+  text-decoration: none;
+  padding: 0.8em 1.2em;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.botoes-verificacao a:hover {
+  background-color: #1565c0;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+}
+
+.imagem-tematica {
+  max-width: 300px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.secao-verificacao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  background-color: #e3f2fd;
+}
+
+.botao-verificar-destaque {
+  background-color: #1e88e5;
+  color: white;
+  font-size: 1.5em;
+  padding: 1em 2em;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: background 0.3s, transform 0.2s;
+}
+
+.botao-verificar-destaque:hover {
+  background-color: #1565c0;
+  transform: scale(1.05);
+}
+
+.materias-lista li {
+  margin-bottom: 2em; /* aumenta o espaço entre os itens */
+  padding-bottom: 1em;
+  border-bottom: 1px solid #ddd; /* opcional: linha divisória */
+}
+
+#quiz {
+  margin-top: 3em;
+  padding: 2em;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+}
+
+#quiz-container button {
+  margin: 0.5em 0;
+  padding: 0.8em 1.2em;
+  font-size: 1em;
+}
+
+#quiz {
+  margin-top: 3em;
+  padding: 2em;
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+#quiz h2 {
+  font-size: 2em;
+  color: #1e88e5;
+  margin-bottom: 1em;
+}
+
+#quiz-container h3 {
+  font-size: 1.3em;
+  margin-bottom: 1em;
+  color: #333;
+}
+
+#quiz-container button {
+  display: block;
+  width: 80%;
+  margin: 0.5em auto;
+  padding: 1em;
+  font-size: 1em;
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#quiz-container button:hover {
+  background-color: #1565c0;
+  transform: scale(1.05);
+}
+
+#feedback {
+  margin-top: 1em;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.cabecalho-destaque {
+  background: linear-gradient(90deg, #1e88e5, #42a5f5);
+  color: white;
+  padding: 1.5em 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.container-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2em;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.logo-fake-news {
+  width: 60px;
+  height: auto;
+}
+
+.menu-links {
+  display: flex;
+  gap: 2em;
+  list-style: none;
+}
+
+.menu-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.btn-verificar-destaque {
+  background-color: white;
+  color: #1e88e5;
+  padding: 0.8em 1.5em;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-verificar-destaque:hover {
+  background-color: #e3f2fd;
+  transform: scale(1.05);
+}
+
+.cabecalho-com-imagem {
+  background-image: url('C:\Users\vaine\Downloads\fake-news-removebg-preview.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 3em 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.conteudo-cabecalho {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
